@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quiz Redes - Quizizz style</title>
+  <style>
+    :root{--bg:#f7f9fc;--card:#fff;--accent:#2b6cb0;--ok:#2f855a;--bad:#c53030}
+    body{font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);margin:0;padding:24px}
+    .container{max-width:980px;margin:0 auto}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    header h1{margin:0;font-size:20px}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(20,20,20,0.06)}
+    .question{padding:12px;border-radius:8px;margin-bottom:10px;border:1px solid #eef2f7}
+    .qtext{font-weight:600;margin-bottom:8px}
+    .opts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+    label{display:flex;align-items:center;gap:10px;padding:8px;border-radius:8px;cursor:pointer}
+    input[type=radio]{accent-color:var(--accent)}
+    .actions{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+    button{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:8px;cursor:pointer}
+    button.secondary{background:#e2e8f0;color:#111}
+    .results{margin-top:14px;padding:12px;border-radius:8px}
+    .correct{color:var(--ok);font-weight:700}
+    .incorrect{color:var(--bad);font-weight:700}
+    .small{font-size:13px;color:#556}
+    footer{margin-top:16px;text-align:center;color:#667}
+  </style>
+<style>
+    body {
+        background: #f3f3f9;
+        font-family: Arial, sans-serif;
+    }
+    .quiz-container {
+        background: white;
+        padding: 20px;
+        margin: 20px auto;
+        max-width: 700px;
+        border-radius: 12px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    button {
+        padding: 10px 20px;
+        background: #4a00e0;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 1rem;
+        transition: 0.3s;
+    }
+    button:hover {
+        background: #6a11f3;
+    }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 style="text-align:center; font-size:2rem; color:#4a00e0; margin-bottom:20px;">QUIZZ DO DT REDES</h1>
+      <div class="small">Marque uma opção por questão e clique em <b>Enviar</b> para ver o resultado.</div>
+    </header>
+
+    <div class="card">
+      <form id="quizForm">
+
+        <!-- Questions -->
+
+        <!-- We'll generate 30 question blocks here manually -->
+
+        <div class="question" id="q1">
+          <div class="qtext">1. A classe de IP que abrange o intervalo de 192 a 223 pertence à:</div>
+          <div class="opts">
+            <label><input type="radio" name="q1" value="A"> A) Classe A</label>
+            <label><input type="radio" name="q1" value="B"> B) Classe B</label>
+            <label><input type="radio" name="q1" value="C"> C) Classe C</label>
+            <label><input type="radio" name="q1" value="D"> D) Classe D</label>
+            <label><input type="radio" name="q1" value="E"> E) Classe E</label>
+          </div>
+        </div>
+
+        <div class="question" id="q2">
+          <div class="qtext">2. Qual é a máscara padrão de rede da Classe B?</div>
+          <div class="opts">
+            <label><input type="radio" name="q2" value="A"> A) 255.255.255.0</label>
+            <label><input type="radio" name="q2" value="B"> B) 255.0.0.0</label>
+            <label><input type="radio" name="q2" value="C"> C) 255.255.0.0</label>
+            <label><input type="radio" name="q2" value="D"> D) 255.255.255.255</label>
+            <label><input type="radio" name="q2" value="E"> E) 255.255.255.128</label>
+          </div>
+        </div>
+
+        <div class="question" id="q3">
+          <div class="qtext">3. O endereço 127.0.0.1 é utilizado para:</div>
+          <div class="opts">
+            <label><input type="radio" name="q3" value="A"> A) Testar conectividade externa</label>
+            <label><input type="radio" name="q3" value="B"> B) Conectar a rede Wi-Fi</label>
+            <label><input type="radio" name="q3" value="C"> C) Testar a própria máquina (loopback)</label>
+            <label><input type="radio" name="q3" value="D"> D) Descobrir o IP público</label>
+            <label><input type="radio" name="q3" value="E"> E) Atribuir IP dinâmico</label>
+          </div>
+        </div>
+
+        <div class="question" id="q4">
+          <div class="qtext">4. O endereço 169.254.x.x indica:</div>
+          <div class="opts">
+            <label><input type="radio" name="q4" value="A"> A) IP de broadcast</label>
+            <label><input type="radio" name="q4" value="B"> B) Falha no DHCP</label>
+            <label><input type="radio" name="q4" value="C"> C) Endereço reservado</label>
+            <label><input type="radio" name="q4" value="D"> D) IP estático</label>
+            <label><input type="radio" name="q4" value="E"> E) Endereço multicast</label>
+          </div>
+        </div>
+
+        <div class="question" id="q5">
+          <div class="qtext">5. Qual comando é usado para testar a conectividade entre dois dispositivos na rede?</div>
+          <div class="opts">
+            <label><input type="radio" name="q5" value="A"> A) Arp -a</label>
+            <label><input type="radio" name="q5" value="B"> B) Tracert</label>
+            <label><input type="radio" name="q5" value="C"> C) Ping</label>
+            <label><input type="radio" name="q5" value="D"> D) Ipconfig</label>
+            <label><input type="radio" name="q5" value="E"> E) Nslookup</label>
+          </div>
+        </div>
+
+        <div class="question" id="q6">
+          <div class="qtext">6. O TTL (Time to Live) em uma comunicação IP indica:</div>
+          <div class="opts">
+            <label><input type="radio" name="q6" value="A"> A) Tempo de resposta do servidor</label>
+            <label><input type="radio" name="q6" value="B"> B) Quantidade de saltos que o pacote pode fazer</label>
+            <label><input type="radio" name="q6" value="C"> C) Tempo de latência da rede</label>
+            <label><input type="radio" name="q6" value="D"> D) Número de portas disponíveis</label>
+            <label><input type="radio" name="q6" value="E"> E) Tamanho máximo do pacote</label>
+          </div>
+        </div>
+
+        <div class="question" id="q7">
+          <div class="qtext">7. O protocolo ICMP é utilizado para:</div>
+          <div class="opts">
+            <label><input type="radio" name="q7" value="A"> A) Criptografia de pacotes</label>
+            <label><input type="radio" name="q7" value="B"> B) Testes de conectividade</label>
+            <label><input type="radio" name="q7" value="C"> C) Autenticação de usuários</label>
+            <label><input type="radio" name="q7" value="D"> D) Transferência de arquivos</label>
+            <label><input type="radio" name="q7" value="E"> E) Roteamento dinâmico</label>
+          </div>
+        </div>
+
+        <div class="question" id="q8">
+          <div class="qtext">8. Na topologia estrela, todos os dispositivos se conectam a:</div>
+          <div class="opts">
+            <label><input type="radio" name="q8" value="A"> A) Um roteador central</label>
+            <label><input type="radio" name="q8" value="B"> B) Um switch ou hub central</label>
+            <label><input type="radio" name="q8" value="C"> C) Um servidor dedicado</label>
+            <label><input type="radio" name="q8" value="D"> D) Uma conexão ponto a ponto</label>
+            <label><input type="radio" name="q8" value="E"> E) Uma rede mesh</label>
+          </div>
+        </div>
+
+        <div class="question" id="q9">
+          <div class="qtext">9. Um broadcast envia dados:</div>
+          <div class="opts">
+            <label><input type="radio" name="q9" value="A"> A) Para um único host</label>
+            <label><input type="radio" name="q9" value="B"> B) Para todos os hosts da rede</label>
+            <label><input type="radio" name="q9" value="C"> C) Para um grupo específico</label>
+            <label><input type="radio" name="q9" value="D"> D) Para o servidor apenas</label>
+            <label><input type="radio" name="q9" value="E"> E) Para a internet</label>
+          </div>
+        </div>
+
+        <div class="question" id="q10">
+          <div class="qtext">10. Uma VLAN é usada para:</div>
+          <div class="opts">
+            <label><input type="radio" name="q10" value="A"> A) Reduzir a velocidade de rede</label>
+            <label><input type="radio" name="q10" value="B"> B) Conectar roteadores</label>
+            <label><input type="radio" name="q10" value="C"> C) Segmentar logicamente redes em um mesmo switch</label>
+            <label><input type="radio" name="q10" value="D"> D) Aumentar o alcance físico</label>
+            <label><input type="radio" name="q10" value="E"> E) Bloquear portas TCP</label>
+          </div>
+        </div>
+
+        <div class="question" id="q11">
+          <div class="qtext">11. O comando Cisco para entrar no modo privilegiado é:</div>
+          <div class="opts">
+            <label><input type="radio" name="q11" value="A"> A) configure terminal</label>
+            <label><input type="radio" name="q11" value="B"> B) enable</label>
+            <label><input type="radio" name="q11" value="C"> C) hostname</label>
+            <label><input type="radio" name="q11" value="D"> D) show vlan</label>
+            <label><input type="radio" name="q11" value="E"> E) interface fastEthernet</label>
+          </div>
+        </div>
+
+        <div class="question" id="q12">
+          <div class="qtext">12. O comando para criar uma VLAN no switch é:</div>
+          <div class="opts">
+            <label><input type="radio" name="q12" value="A"> A) vlan add</label>
+            <label><input type="radio" name="q12" value="B"> B) interface vlan</label>
+            <label><input type="radio" name="q12" value="C"> C) vlan [número]</label>
+            <label><input type="radio" name="q12" value="D"> D) ip address vlan</label>
+            <label><input type="radio" name="q12" value="E"> E) config vlan</label>
+          </div>
+        </div>
+
+        <div class="question" id="q13">
+          <div class="qtext">13. Para nomear uma VLAN, utiliza-se o comando:</div>
+          <div class="opts">
+            <label><input type="radio" name="q13" value="A"> A) switchport vlan name</label>
+            <label><input type="radio" name="q13" value="B"> B) name vlan [nome]</label>
+            <label><input type="radio" name="q13" value="C"> C) vlan-name [nome]</label>
+            <label><input type="radio" name="q13" value="D"> D) switchport mode trunk</label>
+            <label><input type="radio" name="q13" value="E"> E) hostname vlan</label>
+          </div>
+        </div>
+
+        <div class="question" id="q14">
+          <div class="qtext">14. O comando que mostra um resumo das VLANs configuradas é:</div>
+          <div class="opts">
+            <label><input type="radio" name="q14" value="A"> A) show vlan brief</label>
+            <label><input type="radio" name="q14" value="B"> B) show interfaces</label>
+            <label><input type="radio" name="q14" value="C"> C) show running-config</label>
+            <label><input type="radio" name="q14" value="D"> D) vlan summary</label>
+            <label><input type="radio" name="q14" value="E"> E) vlan list</label>
+          </div>
+        </div>
+
+        <div class="question" id="q15">
+          <div class="qtext">15. A VLAN padrão em um switch Cisco é:</div>
+          <div class="opts">
+            <label><input type="radio" name="q15" value="A"> A) VLAN 10</label>
+            <label><input type="radio" name="q15" value="B"> B) VLAN 99</label>
+            <label><input type="radio" name="q15" value="C"> C) VLAN 1</label>
+            <label><input type="radio" name="q15" value="D"> D) VLAN 0</label>
+            <label><input type="radio" name="q15" value="E"> E) VLAN 100</label>
+          </div>
+        </div>
+
+        <div class="question" id="q16">
+          <div class="qtext">16. O gateway padrão serve para:</div>
+          <div class="opts">
+            <label><input type="radio" name="q16" value="A"> A) Atribuir IPs automaticamente</label>
+            <label><input type="radio" name="q16" value="B"> B) Interligar redes diferentes</label>
+            <label><input type="radio" name="q16" value="C"> C) Criar VLANs</label>
+            <label><input type="radio" name="q16" value="D"> D) Definir broadcast</label>
+            <label><input type="radio" name="q16" value="E"> E) Reduzir tráfego</label>
+          </div>
+        </div>
+
+        <div class="question" id="q17">
+          <div class="qtext">17. O DHCP tem a função de:</div>
+          <div class="opts">
+            <label><input type="radio" name="q17" value="A"> A) Atribuir IPs automaticamente aos hosts</label>
+            <label><input type="radio" name="q17" value="B"> B) Armazenar senhas da rede</label>
+            <label><input type="radio" name="q17" value="C"> C) Fazer controle de acesso</label>
+            <label><input type="radio" name="q17" value="D"> D) Gerar logs de rede</label>
+            <label><input type="radio" name="q17" value="E"> E) Identificar dispositivos MAC</label>
+          </div>
+        </div>
+
+        <div class="question" id="q18">
+          <div class="qtext">18. O endereço 192.168.0.0/27 suporta quantos hosts válidos?</div>
+          <div class="opts">
+            <label><input type="radio" name="q18" value="A"> A) 16</label>
+            <label><input type="radio" name="q18" value="B"> B) 32</label>
+            <label><input type="radio" name="q18" value="C"> C) 30</label>
+            <label><input type="radio" name="q18" value="D"> D) 28</label>
+            <label><input type="radio" name="q18" value="E"> E) 24</label>
+          </div>
+        </div>
+
+        <div class="question" id="q19">
+          <div class="qtext">19. Qual é o broadcast da sub-rede 192.168.0.32/27?</div>
+          <div class="opts">
+            <label><input type="radio" name="q19" value="A"> A) 192.168.0.63</label>
+            <label><input type="radio" name="q19" value="B"> B) 192.168.0.31</label>
+            <label><input type="radio" name="q19" value="C"> C) 192.168.0.95</label>
+            <label><input type="radio" name="q19" value="D"> D) 192.168.0.64</label>
+            <label><input type="radio" name="q19" value="E"> E) 192.168.0.62</label>
+          </div>
+        </div>
+
+        <div class="question" id="q20">
+          <div class="qtext">20. As redes LAN, MAN e WAN diferenciam-se principalmente por:</div>
+          <div class="opts">
+            <label><input type="radio" name="q20" value="A"> A) Tipo de cabo</label>
+            <label><input type="radio" name="q20" value="B"> B) Alcance geográfico</label>
+            <label><input type="radio" name="q20" value="C"> C) Número de VLANs</label>
+            <label><input type="radio" name="q20" value="D"> D) Tipo de IP</label>
+            <label><input type="radio" name="q20" value="E"> E) Máscara de rede</label>
+          </div>
+        </div>
+
+        <div class="question" id="q21">
+          <div class="qtext">21. Um roteador opera em qual camada do modelo TCP/IP?</div>
+          <div class="opts">
+            <label><input type="radio" name="q21" value="A"> A) Aplicação</label>
+            <label><input type="radio" name="q21" value="B"> B) Enlace</label>
+            <label><input type="radio" name="q21" value="C"> C) Rede</label>
+            <label><input type="radio" name="q21" value="D"> D) Transporte</label>
+            <label><input type="radio" name="q21" value="E"> E) Sessão</label>
+          </div>
+        </div>
+
+        <div class="question" id="q22">
+          <div class="qtext">22. O comando no shutdown em um switch serve para:</div>
+          <div class="opts">
+            <label><input type="radio" name="q22" value="A"> A) Reiniciar o dispositivo</label>
+            <label><input type="radio" name="q22" value="B"> B) Ligar uma interface desativada</label>
+            <label><input type="radio" name="q22" value="C"> C) Apagar a configuração</label>
+            <label><input type="radio" name="q22" value="D"> D) Criar uma VLAN</label>
+            <label><input type="radio" name="q22" value="E"> E) Testar conectividade</label>
+          </div>
+        </div>
+
+        <div class="question" id="q23">
+          <div class="qtext">23. Portas bem conhecidas (well-known ports) são atribuídas pelo:</div>
+          <div class="opts">
+            <label><input type="radio" name="q23" value="A"> A) IEEE</label>
+            <label><input type="radio" name="q23" value="B"> B) ICANN</label>
+            <label><input type="radio" name="q23" value="C"> C) IANA</label>
+            <label><input type="radio" name="q23" value="D"> D) ISO</label>
+            <label><input type="radio" name="q23" value="E"> E) ITU</label>
+          </div>
+        </div>
+
+        <div class="question" id="q24">
+          <div class="qtext">24. O protocolo FTP utiliza qual camada do modelo TCP/IP?</div>
+          <div class="opts">
+            <label><input type="radio" name="q24" value="A"> A) Aplicação</label>
+            <label><input type="radio" name="q24" value="B"> B) Transporte</label>
+            <label><input type="radio" name="q24" value="C"> C) Rede</label>
+            <label><input type="radio" name="q24" value="D"> D) Enlace</label>
+            <label><input type="radio" name="q24" value="E"> E) Física</label>
+          </div>
+        </div>
+
+        <div class="question" id="q25">
+          <div class="qtext">25. Em uma VLAN, cada grupo lógico tem:</div>
+          <div class="opts">
+            <label><input type="radio" name="q25" value="A"> A) O mesmo domínio de broadcast</label>
+            <label><input type="radio" name="q25" value="B"> B) Domínios de broadcast diferentes</label>
+            <label><input type="radio" name="q25" value="C"> C) O mesmo IP</label>
+            <label><input type="radio" name="q25" value="D"> D) A mesma máscara</label>
+            <label><input type="radio" name="q25" value="E"> E) Nenhum endereço IP</label>
+          </div>
+        </div>
+
+        <div class="question" id="q26">
+          <div class="qtext">26. O IP 192.168.0.1 é comumente usado como:</div>
+          <div class="opts">
+            <label><input type="radio" name="q26" value="A"> A) Servidor DNS</label>
+            <label><input type="radio" name="q26" value="B"> B) Gateway padrão</label>
+            <label><input type="radio" name="q26" value="C"> C) Endereço de loopback</label>
+            <label><input type="radio" name="q26" value="D"> D) Endereço multicast</label>
+            <label><input type="radio" name="q26" value="E"> E) IP dinâmico</label>
+          </div>
+        </div>
+
+        <div class="question" id="q27">
+          <div class="qtext">27. O comando para configurar um IP em uma interface VLAN é:</div>
+          <div class="opts">
+            <label><input type="radio" name="q27" value="A"> A) vlan ip address [ip] [máscara]</label>
+            <label><input type="radio" name="q27" value="B"> B) ip address [ip] [máscara]</label>
+            <label><input type="radio" name="q27" value="C"> C) switchport ip [ip]</label>
+            <label><input type="radio" name="q27" value="D"> D) ipconfig interface vlan</label>
+            <label><input type="radio" name="q27" value="E"> E) interface vlan ip set</label>
+          </div>
+        </div>
+
+        <div class="question" id="q28">
+          <div class="qtext">28. Qual dos dispositivos atua na camada física do modelo OSI?</div>
+          <div class="opts">
+            <label><input type="radio" name="q28" value="A"> A) Switch</label>
+            <label><input type="radio" name="q28" value="B"> B) Roteador</label>
+            <label><input type="radio" name="q28" value="C"> C) Hub</label>
+            <label><input type="radio" name="q28" value="D"> D) Bridge</label>
+            <label><input type="radio" name="q28" value="E"> E) Firewall</label>
+          </div>
+        </div>
+
+        <div class="question" id="q29">
+          <div class="qtext">29. A latência mede:</div>
+          <div class="opts">
+            <label><input type="radio" name="q29" value="A"> A) O número de hosts na rede</label>
+            <label><input type="radio" name="q29" value="B"> B) O tempo de envio e resposta de pacotes</label>
+            <label><input type="radio" name="q29" value="C"> C) A quantidade de VLANs</label>
+            <label><input type="radio" name="q29" value="D"> D) A largura de banda disponível</label>
+            <label><input type="radio" name="q29" value="E"> E) O número de portas abertas</label>
+          </div>
+        </div>
+
+        <div class="question" id="q30">
+          <div class="qtext">30. O endereço 255.255.255.255 é usado para:</div>
+          <div class="opts">
+            <label><input type="radio" name="q30" value="A"> A) Loopback</label>
+            <label><input type="radio" name="q30" value="B"> B) Broadcast limitado</label>
+            <label><input type="radio" name="q30" value="C"> C) DHCP</label>
+            <label><input type="radio" name="q30" value="D"> D) Gateway</label>
+            <label><input type="radio" name="q30" value="E"> E) Multicast</label>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit">Enviar</button>
+          <button type="button" class="secondary" id="resetBtn">Redefinir</button>
+        </div>
+
+        <div id="result" class="results" aria-live="polite" style="display:none"></div>
+
+      </form>
+
+      <footer class="small">Se quiser eu acrescento: feedback por questão, mostrar gabarito, embaralhar perguntas, cronômetro, etc.</footer>
+    </div>
+  </div>
+
+  <script>
+    const answers = {
+      q1: 'C', q2: 'C', q3: 'C', q4: 'B', q5: 'C', q6: 'B', q7: 'B', q8: 'B', q9: 'B', q10: 'C',
+      q11: 'B', q12: 'C', q13: 'B', q14: 'A', q15: 'C', q16: 'B', q17: 'A', q18: 'C', q19: 'A', q20: 'B',
+      q21: 'C', q22: 'B', q23: 'C', q24: 'A', q25: 'B', q26: 'B', q27: 'B', q28: 'C', q29: 'B', q30: 'B'
+    };
+
+    const form = document.getElementById('quizForm');
+    const resultDiv = document.getElementById('result');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      let correct = 0;
+      let incorrect = 0;
+      let unanswered = 0;
+      for (let i=1;i<=30;i++){
+        const name = 'q'+i;
+        const el = form.elements[name];
+        let val = null;
+        if(!el) { continue; }
+        // radioNodeList -> check which is checked
+        if(el.length){
+          for(let r=0;r<el.length;r++) if(el[r].checked) val = el[r].value;
+        } else {
+          if(el.checked) val = el.value;
+        }
+        const correctAnswer = answers[name];
+        const qBlock = document.getElementById(name);
+        // reset styles
+        if(qBlock) qBlock.style.borderColor = '#eef2f7';
+
+        if(val === null){
+          unanswered++;
+          // mark unanswered lightly
+          if(qBlock) qBlock.style.opacity = '0.9';
+        } else if(val === correctAnswer){
+          correct++;
+          if(qBlock) qBlock.style.borderColor = 'var(--ok)';
+        } else {
+          incorrect++;
+          if(qBlock) qBlock.style.borderColor = 'var(--bad)';
+        }
+      }
+
+      resultDiv.style.display = 'block';
+      resultDiv.innerHTML = `
+        <div><span class="correct">Corretas: ${correct}</span> — <span class="incorrect">Erradas: ${incorrect}</span></div>
+        <div class="small">Não respondidas: ${unanswered}</div>
+        <div style="margin-top:8px">Pontuação: <strong>${correct} / 30</strong> (${Math.round((correct/30)*100)}%)</div>
+      `;
+
+      // scroll to results
+      resultDiv.scrollIntoView({behavior:'smooth', block:'center'});
+    });
+
+    document.getElementById('resetBtn').addEventListener('click', function(){
+      form.reset();
+      resultDiv.style.display = 'none';
+      for (let i=1;i<=30;i++){
+        const qBlock = document.getElementById('q'+i);
+        if(qBlock) qBlock.style.borderColor = '#eef2f7';
+        if(qBlock) qBlock.style.opacity = '1';
+      }
+    });
+  </script>
+</body>
+</html>
